@@ -9,6 +9,23 @@ export const brandConfig = {
   "contact": "WhatsApp via Linktree",
   "publicLink": "https://linktr.ee/calciobarbershopmalang",
   "instagram": "https://www.instagram.com/calciobarbershopmalang",
+  "designConcept": "Glassmorphism premium grooming landing",
+  "conversionGoal": "Sell Calcio's all-in ritual as one polished chair experience, then push visitors to WhatsApp booking.",
+  "proofPoints": [
+    "Public profile describes an all-in offer: cut, shaving, wash, hot towel, massage, coffee, and tea.",
+    "Mayjen Wiyono address gives a clear neighborhood anchor for map-led conversion.",
+    "The hospitality detail deserves a glassy premium treatment instead of a plain barbershop template."
+  ],
+  "sourceLinks": [
+    {
+      "label": "Calcio Linktree",
+      "url": "https://linktr.ee/calciobarbershopmalang"
+    },
+    {
+      "label": "Calcio Instagram",
+      "url": "https://www.instagram.com/calciobarbershopmalang"
+    }
+  ],
   "theme": {
     "bg": "#101010",
     "accent": "#d2a94a",

@@ -19,6 +19,7 @@
   </g>
   <circle cx="1260" cy="240" r="170" fill="#fffaf0" opacity=".16"/>
   <circle cx="1260" cy="240" r="92" fill="#101010" opacity=".45"/>
+  <g opacity=".6"><circle cx="1160" cy="390" r="170" fill="none" stroke="#d2a94a" stroke-width="16"/><path d="M1040 500c80 70 175 70 255 0" fill="none" stroke="#fffaf0" stroke-width="16"/><path d="M1060 300h220M1010 355h320" stroke="#fff0c8" stroke-width="14"/></g>
   <rect x="120" y="590" width="760" height="190" rx="28" fill="#101010" opacity=".62"/>
   <text x="160" y="675" font-family="Arial, Helvetica, sans-serif" font-size="74" font-weight="900" fill="#fffaf0">Service tiers built around time and finish.</text>
   <text x="164" y="735" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="700" fill="#fff0c8">Kesatrian grooming route</text>
