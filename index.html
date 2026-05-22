@@ -3,108 +3,53 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Calcio Barbershop Malang | Barbershop</title>
-  <meta name="description" content="A premium grooming page centered on Calcio's all-in experience. It sells the ritual, not just the haircut.">
+  <title>Calcio Barbershop Malang | Football-inspired barbershop</title>
+  <meta name="description" content="Own the 'all-in' grooming ritual and connect it to football culture, matchday promos, and chair booking.">
   <meta property="og:title" content="Calcio Barbershop Malang">
-  <meta property="og:description" content="A premium grooming page centered on Calcio's all-in experience. It sells the ritual, not just the haircut.">
+  <meta property="og:description" content="Own the 'all-in' grooming ritual and connect it to football culture, matchday promos, and chair booking.">
   <meta property="og:image" content="./assets/hero.svg">
   <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./styles.css">
 </head>
-<body class="theme-barber-gold">
-  <header class="site-header">
+<body class="theme-calcio" data-layout="calcio" data-motion-profile="calcio">
+  <header class="site-header calcio-nav">
     <a class="logo-lockup" href="#top" aria-label="Calcio Barbershop Malang home">
       <img src="./assets/logo.svg" alt="Logo Calcio Barbershop Malang" data-fallback-logo>
       <span class="logo-fallback">CB</span>
       <strong>Calcio Barbershop Malang</strong>
     </a>
-    <nav aria-label="Primary"><a href="#all-in">All-In</a><a href="#hospitality">Ritual</a><a href="#price-list">Prices</a><a href="#location">Book</a></nav>
+    <nav aria-label="Primary"><a href="#matchday">Matchday</a><a href="#ritual">Ritual</a><a href="#styles">Styles</a><a href="#visit">Book</a></nav>
   </header>
-
   <main id="top">
-    <section class="hero" style="--hero-image:url('./assets/hero.svg')">
-      <div class="hero-overlay"></div>
-      <div class="hero-copy">
-        <p class="eyebrow">All-in barbershop experience</p>
-        <h1>Cut, wash, hot towel, massage, coffee, and tea in one ritual.</h1>
-        <p>A premium grooming page centered on Calcio's all-in experience. It sells the ritual, not just the haircut.</p>
-        <div class="actions">
-          <a class="button primary" href="https://linktr.ee/calciobarbershopmalang" target="_blank" rel="noreferrer">Reserve Chair</a>
-          <a class="button ghost" href="https://www.instagram.com/calciobarbershopmalang" target="_blank" rel="noreferrer">Open Instagram</a>
-        </div>
-      </div>
-      <aside class="identity-card">
-        <img src="./assets/logo.svg" alt="" data-fallback-logo>
-        <span class="logo-fallback big">CB</span>
-        <em>Glassmorphism premium grooming landing</em>
-        <p>Kesatrian grooming route</p>
-        <strong>Barbershop</strong>
-      </aside>
+    <section class="calcio-hero" style="--hero-image:url('./assets/hero.svg')">
+      <div class="scoreboard"><span>Home</span><strong>Calcio</strong><span>All-In</span></div>
+      <div><p class="eyebrow">Football grooming club</p><h1>The all-in chair ritual, built like matchday.</h1><p>Visitor enters matchday mode, sees all-in ritual, chooses player-style cut, then reserves a chair.</p></div>
     </section>
-
-    <section class="visual-strip" aria-label="Calcio Barbershop Malang campaign visuals">
-      <figure style="--image:url('./assets/gallery-1.svg')"><figcaption>All-In Service</figcaption></figure>
-      <figure style="--image:url('./assets/gallery-2.svg')"><figcaption>Hospitality Detail</figcaption></figure>
-      <figure style="--image:url('./assets/gallery-3.svg')"><figcaption>Grooming Packages</figcaption></figure>
+    <section id="matchday" class="matchday-grid"><article><span>Match note</span><strong>All-in ritual</strong></article><article><span>Match note</span><strong>Hot towel and massage</strong></article><article><span>Match note</span><strong>Free flow coffee and tea</strong></article><article><span>Match note</span><strong>Mayjen Wiyono location</strong></article></section>
+    <section id="ritual" class="ritual-line">
+      <h2>Cut, wash, hot towel, massage, coffee, tea.</h2>
+      <ol><li>Pick cut style</li><li>Choose all-in ritual</li><li>Reserve chair</li><li>Enjoy hospitality</li><li>Share matchday look</li></ol>
     </section>
-
-    <section class="source-insights" aria-label="Calcio Barbershop Malang public research">
-      <div class="insight-copy">
-        <p class="eyebrow">Field Notes</p>
-        <h2>Sell Calcio's all-in ritual as one polished chair experience, then push visitors to WhatsApp booking.</h2>
-        <p>Design direction: Glassmorphism premium grooming landing.</p>
-        <div class="source-links"><a href="https://linktr.ee/calciobarbershopmalang" target="_blank" rel="noreferrer">Calcio Linktree</a><a href="https://www.instagram.com/calciobarbershopmalang" target="_blank" rel="noreferrer">Calcio Instagram</a></div>
+    <section id="styles" class="player-cards"><article><span>Express Cut</span><strong>from Rp45k</strong><p>clean fast finish</p></article><article><span>All-In Ritual</span><strong>from Rp85k</strong><p>cut, wash, hot towel, massage</p></article><article><span>Matchday Refresh</span><strong>from Rp110k</strong><p>style plus hospitality</p></article></section>
+    <section class="proof-grid"><article><span>01</span><p>Public profile describes cut, shaving, wash, hot towel, massage, coffee, and tea.</p></article><article><span>02</span><p>Address supports local map-led conversion.</p></article><article><span>03</span><p>Hospitality detail is the key differentiator.</p></article></section>
+    <section id="visit" class="visit-panel">
+    <div>
+      <p class="eyebrow">Visit / Contact</p>
+      <h2>Jl. Mayjen Wiyono No.1, Kesatrian, Malang</h2>
+      <p>Daily 10:00-21:00, all-in ritual by chair availability</p>
+      <p>WhatsApp via Linktree</p>
+      <div class="actions">
+        <a class="button primary" href="https://linktr.ee/calciobarbershopmalang" target="_blank" rel="noreferrer">Open Official Profile</a>
+        <a class="button ghost" href="https://www.instagram.com/calciobarbershopmalang" target="_blank" rel="noreferrer">Instagram</a>
       </div>
-      <div class="insight-grid">
-        <article><span>01</span><p>Public profile describes an all-in offer: cut, shaving, wash, hot towel, massage, coffee, and tea.</p></article><article><span>02</span><p>Mayjen Wiyono address gives a clear neighborhood anchor for map-led conversion.</p></article><article><span>03</span><p>The hospitality detail deserves a glassy premium treatment instead of a plain barbershop template.</p></article>
-      </div>
-    </section>
-
-    <section id="all-in" class="brand-section section-1">
-      <div class="section-copy">
-        <p class="eyebrow">All-In Service</p>
-        <h2>One package with cut, shaving, wash, hot towel, and massage.</h2>
-      </div>
-      <div class="section-panel">
-        <article><span>CB</span><strong>Cut and wash</strong></article><article><span>CB</span><strong>Hot towel</strong></article><article><span>CB</span><strong>Relaxing massage</strong></article>
-      </div>
-    </section><section id="hospitality" class="brand-section section-2">
-      <div class="section-copy">
-        <p class="eyebrow">Hospitality Detail</p>
-        <h2>Coffee and tea become part of the value, not a footnote.</h2>
-      </div>
-      <div class="section-panel">
-        <article><span>CB</span><strong>Free flow coffee</strong></article><article><span>CB</span><strong>Tea service</strong></article><article><span>CB</span><strong>Comfort waiting</strong></article>
-      </div>
-    </section><section id="price-list" class="brand-section section-3">
-      <div class="section-copy">
-        <p class="eyebrow">Grooming Packages</p>
-        <h2>Service tiers built around time and finish.</h2>
-      </div>
-      <div class="section-panel">
-        <article><span>CB</span><strong>Express Cut</strong></article><article><span>CB</span><strong>All-In Grooming</strong></article><article><span>CB</span><strong>Weekend Refresh</strong></article>
-      </div>
-    </section>
-
-    <section id="location" class="location">
-      <div>
-        <p class="eyebrow">Book</p>
-        <h2>Jl. Mayjen Wiyono No.1, Kesatrian, Malang</h2>
-        <p>WhatsApp via Linktree</p>
-        <div class="actions">
-          <a class="button primary" href="https://linktr.ee/calciobarbershopmalang" target="_blank" rel="noreferrer">Reserve Chair</a>
-          <a class="button ghost" href="https://linktr.ee/calciobarbershopmalang" target="_blank" rel="noreferrer">Public profile</a>
-        </div>
-      </div>
-      <iframe title="Calcio Barbershop Malang map" src="https://www.google.com/maps?q=Jl.%20Mayjen%20Wiyono%20No.1%2C%20Kesatrian%2C%20Malang&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-    </section>
+    </div>
+    <iframe title="Calcio Barbershop Malang map" src="https://www.google.com/maps?q=Jl.%20Mayjen%20Wiyono%20No.1%2C%20Kesatrian%2C%20Malang&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  </section>
   </main>
-
   <footer>
-    <span>Calcio Barbershop Malang website concept, tailored for Barbershop.</span>
+    <span>Calcio becomes a grooming club, not just another dark barbershop.</span>
     <a href="https://wa.me/6289506753131?text=Halo%20Albert,%20saya%20mau%20dibuatkan%20website%20brand%20seperti%20demo%20ini." target="_blank" rel="noreferrer">Website by Albert Saputra</a>
   </footer>
-
   <script src="./script.js"></script>
 </body>
 </html>

@@ -1,27 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-label="One package with cut, shaving, wash, hot towel, and massage.">
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-label="All-in inclusions">
   <defs>
-    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
-      <stop offset="0" stop-color="#101010"/>
-      <stop offset="0.55" stop-color="#d2a94a"/>
-      <stop offset="1" stop-color="#fff0c8"/>
-    </linearGradient>
-    <radialGradient id="glow" cx="70%" cy="20%" r="65%">
-      <stop offset="0" stop-color="#fffaf0" stop-opacity=".9"/>
-      <stop offset=".45" stop-color="#fff0c8" stop-opacity=".25"/>
-      <stop offset="1" stop-color="#101010" stop-opacity="0"/>
-    </radialGradient>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#07110c"/><stop offset=".58" stop-color="#111b12"/><stop offset="1" stop-color="#d2a94a"/></linearGradient>
+    <pattern id="grain" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M0 48L48 0M-12 12L12-12M36 60L60 36" stroke="#bdc4a7" stroke-opacity=".13"/></pattern>
   </defs>
   <rect width="1600" height="1000" fill="url(#bg)"/>
-  <rect width="1600" height="1000" fill="url(#glow)"/>
-  <g fill="none" stroke="#fffaf0" stroke-opacity=".24" stroke-width="2">
-    <path d="M120 210 H1480 M120 430 H1480 M120 650 H1480 M120 870 H1480"/>
-    <path d="M280 80 V920 M560 80 V920 M840 80 V920 M1120 80 V920 M1400 80 V920"/>
-  </g>
-  <circle cx="1260" cy="240" r="170" fill="#fffaf0" opacity=".16"/>
-  <circle cx="1260" cy="240" r="92" fill="#101010" opacity=".45"/>
-  <g opacity=".6"><circle cx="1160" cy="390" r="170" fill="none" stroke="#d2a94a" stroke-width="16"/><path d="M1040 500c80 70 175 70 255 0" fill="none" stroke="#fffaf0" stroke-width="16"/><path d="M1060 300h220M1010 355h320" stroke="#fff0c8" stroke-width="14"/></g>
-  <rect x="120" y="590" width="760" height="190" rx="28" fill="#101010" opacity=".62"/>
-  <text x="160" y="675" font-family="Arial, Helvetica, sans-serif" font-size="74" font-weight="900" fill="#fffaf0">One package with cut, shaving, wash, hot towel, and massage.</text>
-  <text x="164" y="735" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="700" fill="#fff0c8">Kesatrian grooming route</text>
-  <text x="128" y="146" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="800" fill="#fffaf0" opacity=".74">ALL-IN SERVICE</text>
+  <rect width="1600" height="1000" fill="url(#grain)"/>
+  <g fill="none" stroke="#fff8dc" stroke-opacity=".18" stroke-width="2"><path d="M120 210H1480M120 430H1480M120 650H1480M120 870H1480"/><path d="M280 80V920M560 80V920M840 80V920M1120 80V920M1400 80V920"/></g>
+  <g fill="none" stroke="#47b36b" stroke-width="9" opacity=".55"><rect x="930" y="220" width="520" height="380"/><circle cx="1190" cy="410" r="95"/><path d="M1190 220v380"/></g>
+  <rect x="118" y="586" width="790" height="204" rx="28" fill="#07110c" opacity=".72"/>
+  <text x="160" y="676" font-family="Arial, Helvetica, sans-serif" font-size="72" font-weight="900" fill="#fff8dc">All-in inclusions</text>
+  <text x="164" y="736" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#47b36b">Chair ritual, hot towel, barber motion, coffee cup, football-inspired wall details.</text>
+  <text x="128" y="146" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="800" fill="#fff8dc" opacity=".74">PROOF</text>
 </svg>

@@ -1,36 +1,34 @@
 # Calcio Barbershop Malang
 
-Standalone landing page for Barbershop.
+Production-grade single-page concept for Football-inspired barbershop.
 
-## Design concept
+## Visual philosophy
 
-Glassmorphism premium grooming landing
+Football grooming club with scoreboard modules, pitch lines, gold ritual cues, and player-style cuts.
 
-## Conversion goal
+## Business logic
 
-Sell Calcio's all-in ritual as one polished chair experience, then push visitors to WhatsApp booking.
+Own the 'all-in' grooming ritual and connect it to football culture, matchday promos, and chair booking.
 
-## Deployment notes
+## Storytelling structure
 
-- Static site entry: `index.html`
-- Local assets: `assets/`
-- Asset paths use relative `./assets/...`
-- `vercel.json` keeps `outputDirectory` at `.`
-- Logo fallback is handled in `script.js`
-- Hero fallback is a CSS gradient behind `./assets/hero.svg`
-- Parallax uses `requestAnimationFrame` in `script.js`
+Visitor enters matchday mode, sees all-in ritual, chooses player-style cut, then reserves a chair.
 
-## Brand-specific sections
+## Motion system
 
-- All-In Service: One package with cut, shaving, wash, hot towel, and massage.
-- Hospitality Detail: Coffee and tea become part of the value, not a footnote.
-- Grooming Packages: Service tiers built around time and finish.
+Scoreboard ticks, pitch-line parallax, active matchday chips.
 
-## Public research injected
+## Conversion strategy
 
-- Public profile describes an all-in offer: cut, shaving, wash, hot towel, massage, coffee, and tea.
-- Mayjen Wiyono address gives a clear neighborhood anchor for map-led conversion.
-- The hospitality detail deserves a glassy premium treatment instead of a plain barbershop template.
+Primary route is reserve chair; secondary route is matchday/community promo.
+
+## Operational content included
+
+- Hours: Daily 10:00-21:00, all-in ritual by chair availability
+- Contact: WhatsApp via Linktree
+- Pricing/offer cards: Express Cut from Rp45k, All-In Ritual from Rp85k, Matchday Refresh from Rp110k
+- Workflow: Pick cut style -> Choose all-in ritual -> Reserve chair -> Enjoy hospitality -> Share matchday look
+- Policies: All-in service depends on chair availability. / Matchday promos may have limited slots. / Booking is confirmed through official profile.
 
 ## Source links
 
