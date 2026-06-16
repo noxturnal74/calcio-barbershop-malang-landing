@@ -4,52 +4,241 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Calcio Barbershop Malang | Football-inspired barbershop</title>
-  <meta name="description" content="Own the 'all-in' grooming ritual and connect it to football culture, matchday promos, and chair booking.">
+  <meta name="description" content="A football-barber experience with lineup-style staff, haircut catalog, matchday promos, community energy, and schedule booking.">
+  <link rel="canonical" href="https://calcio-barbershop-malang-landing.vercel.app/">
+  <meta property="og:type" content="website">
   <meta property="og:title" content="Calcio Barbershop Malang">
-  <meta property="og:description" content="Own the 'all-in' grooming ritual and connect it to football culture, matchday promos, and chair booking.">
-  <meta property="og:image" content="./assets/hero.svg">
+  <meta property="og:description" content="A football-barber experience with lineup-style staff, haircut catalog, matchday promos, community energy, and schedule booking.">
+  <meta property="og:url" content="https://calcio-barbershop-malang-landing.vercel.app/">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&amp;fit=crop&amp;w=1500&amp;q=78">
   <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://images.unsplash.com">
   <link rel="stylesheet" href="./styles.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"HealthAndBeautyBusiness","name":"Calcio Barbershop Malang","url":"https://calcio-barbershop-malang-landing.vercel.app","address":"Jl. Mayjen Wiyono No.1, Kesatrian, Malang","description":"A football-barber experience with lineup-style staff, haircut catalog, matchday promos, community energy, and schedule booking.","sameAs":["https://linktr.ee/calciobarbershopmalang","https://www.instagram.com/calciobarbershopmalang"],"openingHours":"Daily 10:00-21:00"}</script>
 </head>
-<body class="theme-calcio" data-layout="calcio" data-motion-profile="calcio">
-  <header class="site-header calcio-nav">
+<body id="top" data-layout="calcio" data-brand="calcio-barbershop-malang">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
     <a class="logo-lockup" href="#top" aria-label="Calcio Barbershop Malang home">
-      <img src="./assets/logo.svg" alt="Logo Calcio Barbershop Malang" data-fallback-logo>
-      <span class="logo-fallback">CB</span>
-      <strong>Calcio Barbershop Malang</strong>
+      <img src="./assets/logo.svg" alt="Calcio Barbershop Malang logo" width="48" height="48" data-fallback-image>
+      <span>Calcio</span>
     </a>
-    <nav aria-label="Primary"><a href="#matchday">Matchday</a><a href="#ritual">Ritual</a><a href="#styles">Styles</a><a href="#visit">Book</a></nav>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>Menu</button>
+    <nav id="site-nav" class="site-nav" aria-label="Primary navigation" data-nav-panel>
+      <a href="#packages" data-nav-link>Offers</a>
+<a href="#gallery" data-nav-link>Gallery</a>
+<a href="#proof" data-nav-link>Proof</a>
+<a href="#business-info" data-nav-link>Visit</a>
+<a href="#faq" data-nav-link>FAQ</a>
+    </nav>
   </header>
-  <main id="top">
-    <section class="calcio-hero" style="--hero-image:url('./assets/hero.svg')">
-      <div class="scoreboard"><span>Home</span><strong>Calcio</strong><span>All-In</span></div>
-      <div><p class="eyebrow">Football grooming club</p><h1>The all-in chair ritual, built like matchday.</h1><p>Visitor enters matchday mode, sees all-in ritual, chooses player-style cut, then reserves a chair.</p></div>
-    </section>
-    <section id="matchday" class="matchday-grid"><article><span>Match note</span><strong>All-in ritual</strong></article><article><span>Match note</span><strong>Hot towel and massage</strong></article><article><span>Match note</span><strong>Free flow coffee and tea</strong></article><article><span>Match note</span><strong>Mayjen Wiyono location</strong></article></section>
-    <section id="ritual" class="ritual-line">
-      <h2>Cut, wash, hot towel, massage, coffee, tea.</h2>
-      <ol><li>Pick cut style</li><li>Choose all-in ritual</li><li>Reserve chair</li><li>Enjoy hospitality</li><li>Share matchday look</li></ol>
-    </section>
-    <section id="styles" class="player-cards"><article><span>Express Cut</span><strong>from Rp45k</strong><p>clean fast finish</p></article><article><span>All-In Ritual</span><strong>from Rp85k</strong><p>cut, wash, hot towel, massage</p></article><article><span>Matchday Refresh</span><strong>from Rp110k</strong><p>style plus hospitality</p></article></section>
-    <section class="proof-grid"><article><span>01</span><p>Public profile describes cut, shaving, wash, hot towel, massage, coffee, and tea.</p></article><article><span>02</span><p>Address supports local map-led conversion.</p></article><article><span>03</span><p>Hospitality detail is the key differentiator.</p></article></section>
-    <section id="visit" class="visit-panel">
-    <div>
-      <p class="eyebrow">Visit / Contact</p>
-      <h2>Jl. Mayjen Wiyono No.1, Kesatrian, Malang</h2>
-      <p>Daily 10:00-21:00, all-in ritual by chair availability</p>
-      <p>WhatsApp via Linktree</p>
+  <main id="main">
+    <section class="hero hero-calcio" aria-labelledby="hero-title">
+    <div class="hero-copy reveal">
+      <p class="eyebrow">Football-inspired barbershop</p>
+      <h1 id="hero-title">Your matchday lineup starts at the chair.</h1>
+      <p>A football-barber experience with lineup-style staff, haircut catalog, matchday promos, community energy, and schedule booking.</p>
       <div class="actions">
-        <a class="button primary" href="https://linktr.ee/calciobarbershopmalang" target="_blank" rel="noreferrer">Open Official Profile</a>
+        <button type="button" class="button primary" data-open-modal="contact-modal">Book Matchday Cut</button>
+        <a class="button ghost" href="#gallery">View Lineup</a>
+      </div>
+      <div class="hero-status">
+        <span data-business-status data-open="10" data-close="21">Checking open status...</span>
+        <span>Daily 10:00-21:00</span>
+      </div>
+    </div>
+    <figure class="image-frame hero-image" data-gallery-item>
+    <button class="gallery-button" type="button" data-lightbox-src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&amp;fit=crop&amp;w=1500&amp;q=78" data-lightbox-alt="Calcio real hero image">
+      <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&amp;fit=crop&amp;w=1500&amp;q=78" alt="Calcio real hero image" width="1200" height="820" fetchpriority="high" data-fallback-image>
+      <span class="image-fallback">Image unavailable - Calcio real hero image</span>
+    </button>
+    <figcaption>Calcio real hero image</figcaption>
+  </figure>
+  </section>
+  <section id="lineup" class="section lineup-section"><div class="section-heading reveal"><p class="eyebrow">Starting lineup</p><h2>Choose the barber like a matchday lineup.</h2></div><div class="scoreboard" data-selector-group><button type="button" data-select-card aria-pressed="true">Keeper clean-up</button>
+<button type="button" data-select-card aria-pressed="false">Midfield fade</button>
+<button type="button" data-select-card aria-pressed="false">Striker crop</button></div></section>
+  <section id="catalog" class="section catalog-section"><div class="filter-bar" data-filter-group aria-label="Haircut catalog filter">
+    <button type="button" data-filter="all" aria-pressed="true">all</button>
+<button type="button" data-filter="cut" aria-pressed="false">cut</button>
+<button type="button" data-filter="promo" aria-pressed="false">promo</button>
+<button type="button" data-filter="event" aria-pressed="false">event</button>
+  </div><div class="offer-grid"><article class="offer-card reveal" data-offer-card data-category="cut">
+    <button type="button" class="offer-select" data-package="Starting XI Cut" data-price="From Rp45k" aria-pressed="true">
+      <span>Starting XI Cut</span>
+      <strong>From Rp45k</strong>
+      <em>Clean matchday haircut</em>
+    </button>
+  </article>
+<article class="offer-card reveal" data-offer-card data-category="cut">
+    <button type="button" class="offer-select" data-package="Captain Fade" data-price="From Rp60k" aria-pressed="false">
+      <span>Captain Fade</span>
+      <strong>From Rp60k</strong>
+      <em>Sharper finish</em>
+    </button>
+  </article>
+<article class="offer-card reveal" data-offer-card data-category="promo">
+    <button type="button" class="offer-select" data-package="Derby Package" data-price="From Rp80k" aria-pressed="false">
+      <span>Derby Package</span>
+      <strong>From Rp80k</strong>
+      <em>Cut plus wash</em>
+    </button>
+  </article>
+<article class="offer-card reveal" data-offer-card data-category="event">
+    <button type="button" class="offer-select" data-package="Watch Party Slot" data-price="Ask admin" aria-pressed="false">
+      <span>Watch Party Slot</span>
+      <strong>Ask admin</strong>
+      <em>Community tie-in</em>
+    </button>
+  </article></div></section>
+  <section id="promo" class="section promo-section"><div class="section-heading reveal"><p class="eyebrow">Matchday promo switcher</p><h2>Football energy becomes a practical booking reason.</h2></div><div class="tab-panel" data-tab-group><button type="button" data-tab="home" aria-pressed="true">Home Match</button><button type="button" data-tab="derby" aria-pressed="false">Derby Week</button><button type="button" data-tab="final" aria-pressed="false">Final Night</button><p data-tab-output>Home Match selected - ask admin for available promo.</p></div></section>
+  <section id="before-after" class="section before-after-section" aria-labelledby="ba-title">
+    <div class="section-heading reveal"><p class="eyebrow">Before / after</p><h2 id="ba-title">Haircut proof framed like match highlights.</h2></div>
+    <div class="before-after" data-before-after>
+      <figure class="image-frame ba-before" data-gallery-item>
+    <button class="gallery-button" type="button" data-lightbox-src="https://images.unsplash.com/photo-1518091043644-c1d4457512c6?auto=format&amp;fit=crop&amp;w=1500&amp;q=78" data-lightbox-alt="Calcio before reference">
+      <img src="https://images.unsplash.com/photo-1518091043644-c1d4457512c6?auto=format&amp;fit=crop&amp;w=1500&amp;q=78" alt="Calcio before reference" width="1200" height="820" loading="lazy" data-fallback-image>
+      <span class="image-fallback">Image unavailable - Calcio before reference</span>
+    </button>
+    <figcaption>Calcio before reference</figcaption>
+  </figure>
+      <div class="image-frame ba-after"><img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&amp;fit=crop&amp;w=1500&amp;q=78" alt="Calcio after haircut proof" width="1200" height="820" loading="lazy" data-fallback-image><span class="image-fallback">After image unavailable</span></div>
+      <label>Result reveal <input type="range" min="5" max="95" value="50" data-before-after-range></label>
+    </div>
+  </section>
+  <section id="gallery" class="section gallery-section" aria-labelledby="gallery-title">
+    <div class="section-heading reveal">
+      <p class="eyebrow">Football barber gallery</p>
+      <h2 id="gallery-title">Real-photo direction with visible proof, atmosphere, detail, and business context.</h2>
+    </div>
+    <div class="gallery-grid">
+      <figure class="image-frame " data-gallery-item>
+    <button class="gallery-button" type="button" data-lightbox-src="https://images.unsplash.com/photo-1517927033932-b3d18e61fb3a?auto=format&amp;fit=crop&amp;w=1500&amp;q=78" data-lightbox-alt="Calcio hero atmosphere">
+      <img src="https://images.unsplash.com/photo-1517927033932-b3d18e61fb3a?auto=format&amp;fit=crop&amp;w=1500&amp;q=78" alt="Calcio hero atmosphere" width="1200" height="820" loading="lazy" data-fallback-image>
+      <span class="image-fallback">Image unavailable - Calcio hero atmosphere</span>
+    </button>
+    <figcaption>Calcio hero atmosphere</figcaption>
+  </figure>
+<figure class="image-frame " data-gallery-item>
+    <button class="gallery-button" type="button" data-lightbox-src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&amp;fit=crop&amp;w=1500&amp;q=78" data-lightbox-alt="Calcio service detail">
+      <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&amp;fit=crop&amp;w=1500&amp;q=78" alt="Calcio service detail" width="1200" height="820" loading="lazy" data-fallback-image>
+      <span class="image-fallback">Image unavailable - Calcio service detail</span>
+    </button>
+    <figcaption>Calcio service detail</figcaption>
+  </figure>
+<figure class="image-frame " data-gallery-item>
+    <button class="gallery-button" type="button" data-lightbox-src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&amp;fit=crop&amp;w=1500&amp;q=78" data-lightbox-alt="Calcio customer moment">
+      <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&amp;fit=crop&amp;w=1500&amp;q=78" alt="Calcio customer moment" width="1200" height="820" loading="lazy" data-fallback-image>
+      <span class="image-fallback">Image unavailable - Calcio customer moment</span>
+    </button>
+    <figcaption>Calcio customer moment</figcaption>
+  </figure>
+<figure class="image-frame " data-gallery-item>
+    <button class="gallery-button" type="button" data-lightbox-src="https://images.unsplash.com/photo-1518091043644-c1d4457512c6?auto=format&amp;fit=crop&amp;w=1500&amp;q=78" data-lightbox-alt="Calcio product close-up">
+      <img src="https://images.unsplash.com/photo-1518091043644-c1d4457512c6?auto=format&amp;fit=crop&amp;w=1500&amp;q=78" alt="Calcio product close-up" width="1200" height="820" loading="lazy" data-fallback-image>
+      <span class="image-fallback">Image unavailable - Calcio product close-up</span>
+    </button>
+    <figcaption>Calcio product close-up</figcaption>
+  </figure>
+<figure class="image-frame " data-gallery-item>
+    <button class="gallery-button" type="button" data-lightbox-src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&amp;fit=crop&amp;w=1500&amp;q=78" data-lightbox-alt="Calcio business context">
+      <img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&amp;fit=crop&amp;w=1500&amp;q=78" alt="Calcio business context" width="1200" height="820" loading="lazy" data-fallback-image>
+      <span class="image-fallback">Image unavailable - Calcio business context</span>
+    </button>
+    <figcaption>Calcio business context</figcaption>
+  </figure>
+<figure class="image-frame " data-gallery-item>
+    <button class="gallery-button" type="button" data-lightbox-src="https://images.unsplash.com/photo-1529900748604-07564a03e7a6?auto=format&amp;fit=crop&amp;w=1500&amp;q=78" data-lightbox-alt="Calcio proof visual">
+      <img src="https://images.unsplash.com/photo-1529900748604-07564a03e7a6?auto=format&amp;fit=crop&amp;w=1500&amp;q=78" alt="Calcio proof visual" width="1200" height="820" loading="lazy" data-fallback-image>
+      <span class="image-fallback">Image unavailable - Calcio proof visual</span>
+    </button>
+    <figcaption>Calcio proof visual</figcaption>
+  </figure>
+<figure class="image-frame " data-gallery-item>
+    <button class="gallery-button" type="button" data-lightbox-src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&amp;fit=crop&amp;w=1500&amp;q=78" data-lightbox-alt="Calcio gallery detail">
+      <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&amp;fit=crop&amp;w=1500&amp;q=78" alt="Calcio gallery detail" width="1200" height="820" loading="lazy" data-fallback-image>
+      <span class="image-fallback">Image unavailable - Calcio gallery detail</span>
+    </button>
+    <figcaption>Calcio gallery detail</figcaption>
+  </figure>
+    </div>
+  </section>
+  <section id="proof" class="section proof-section" aria-labelledby="proof-title">
+    <div class="section-heading reveal">
+      <p class="eyebrow">Reviews / proof</p>
+      <h2 id="proof-title">Trust signals that answer the doubts real customers bring.</h2>
+    </div>
+    <div class="review-shell" data-review-carousel>
+      <div class="review-track">
+        <blockquote class="review-card is-active" data-review-card><p>Konsep bola harus terasa dari awal.</p><cite>Calcio customer insight</cite></blockquote>
+<blockquote class="review-card " data-review-card><p>Promo matchday bisa jadi alasan booking.</p><cite>Calcio customer insight</cite></blockquote>
+<blockquote class="review-card " data-review-card><p>Lineup barber bikin beda dari barbershop lain.</p><cite>Calcio customer insight</cite></blockquote>
+      </div>
+      <div class="review-controls">
+        <button type="button" data-review-prev aria-label="Previous review">Prev</button>
+        <button type="button" data-review-next aria-label="Next review">Next</button>
+      </div>
+    </div>
+  </section>
+  <section id="business-info" class="section visit-section" aria-labelledby="visit-title">
+    <div class="visit-copy reveal">
+      <p class="eyebrow">Location / contact</p>
+      <h2 id="visit-title">Jl. Mayjen Wiyono No.1, Kesatrian, Malang</h2>
+      <p>Daily 10:00-21:00</p>
+      <p>Official profile booking</p>
+      <p class="status-pill" data-business-status data-open="10" data-close="21">Checking open status...</p>
+      <div class="actions">
+        <button type="button" class="button primary" data-open-modal="contact-modal">Book Matchday Cut</button>
         <a class="button ghost" href="https://www.instagram.com/calciobarbershopmalang" target="_blank" rel="noreferrer">Instagram</a>
       </div>
     </div>
-    <iframe title="Calcio Barbershop Malang map" src="https://www.google.com/maps?q=Jl.%20Mayjen%20Wiyono%20No.1%2C%20Kesatrian%2C%20Malang&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    <div class="map-card reveal">
+      <iframe title="Calcio Barbershop Malang map" src="https://www.google.com/maps?q=Jl.%20Mayjen%20Wiyono%20No.1%2C%20Kesatrian%2C%20Malang&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </section>
+  <section id="faq" class="section faq-section" aria-labelledby="faq-title">
+    <div class="section-heading reveal">
+      <p class="eyebrow">FAQ / policy</p>
+      <h2 id="faq-title">Clear terms reduce chat friction before the customer contacts the business.</h2>
+    </div>
+    <div class="faq-grid">
+      <details class="reveal"><summary>Can I book for matchday?</summary><p>Promo schedule may change by match week.</p></details>
+<details class="reveal"><summary>Are promos tied to football events?</summary><p>Booking confirmed through official profile.</p></details>
+<details class="reveal"><summary>Can I choose barber lineup?</summary><p>Late arrival may move the slot.</p></details>
+    </div>
   </section>
   </main>
-  <footer>
-    <span>Calcio becomes a grooming club, not just another dark barbershop.</span>
+  <footer class="site-footer">
+    <p>Calcio should not look like a normal barbershop: every step feels like matchday, from lineup selection to booking schedule.</p>
     <a href="https://wa.me/6289506753131?text=Halo%20Albert,%20saya%20mau%20dibuatkan%20website%20brand%20seperti%20demo%20ini." target="_blank" rel="noreferrer">Website by Albert Saputra</a>
   </footer>
+  <div class="modal" id="contact-modal" role="dialog" aria-modal="true" aria-labelledby="contact-title" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <form class="modal-panel" data-lead-form novalidate>
+      <button type="button" class="modal-close" data-close-modal aria-label="Close modal">Close</button>
+      <p class="eyebrow">Fast request</p>
+      <h2 id="contact-title">Book Matchday Cut - Calcio</h2>
+      <label>Name <input name="name" data-field="name" autocomplete="name" required></label>
+      <label>Preferred date/time <input name="time" data-field="time" placeholder="Today, 19:00" required></label>
+      <label>Request details <textarea name="notes" data-field="notes" rows="4" placeholder="Saya mau booking haircut matchday di Calcio"></textarea></label>
+      <input type="hidden" data-selected-package value="Starting XI Cut">
+      <p class="form-error" data-form-error aria-live="polite"></p>
+      <div class="modal-actions">
+        <button type="button" class="button ghost" data-whatsapp-generate>Generate WhatsApp</button>
+        <a class="button primary" data-whatsapp-link href="https://wa.me/?text=Saya%20mau%20booking%20haircut%20matchday%20di%20Calcio" target="_blank" rel="noreferrer">Open WhatsApp</a>
+      </div>
+      <p class="small-note">Business WhatsApp number is intentionally stored as a replaceable JS variable when the real number is not confirmed.</p>
+    </form>
+  </div>
+  <div class="modal lightbox" id="lightbox-modal" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-panel lightbox-panel">
+      <button type="button" class="modal-close" data-close-modal aria-label="Close image preview">Close</button>
+      <h2 id="lightbox-title">Image preview</h2>
+      <img data-lightbox-image alt="" width="1200" height="820">
+    </div>
+  </div>
+  <a class="sticky-cta" data-sticky-cta href="https://wa.me/?text=Saya%20mau%20booking%20haircut%20matchday%20di%20Calcio" target="_blank" rel="noreferrer">Book Matchday Cut</a>
   <script src="./script.js"></script>
 </body>
 </html>
